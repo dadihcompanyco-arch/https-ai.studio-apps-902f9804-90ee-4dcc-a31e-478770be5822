@@ -1,0 +1,8 @@
+{
+  "name": "Al-Ahli Account Inquiry & AnyDesk System",
+  "description": "A professional mobile application for managing and tracking Al-Ahli client records, transactions, status, and AnyDesk details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

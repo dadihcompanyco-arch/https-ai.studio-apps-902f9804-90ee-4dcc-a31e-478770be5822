@@ -1,0 +1,74 @@
+{
+  "entities": {
+    "AccountRecord": {
+      "title": "AccountRecord",
+      "description": "Sarab Account Transaction and tracking records",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique record identifier"
+        },
+        "clientName": {
+          "type": "string",
+          "description": "Client name or account name"
+        },
+        "amount": {
+          "type": "string",
+          "description": "Financial amount of the account record"
+        },
+        "orderNumber": {
+          "type": "string",
+          "description": "Order number or AnyDesk ID"
+        },
+        "status": {
+          "type": "string",
+          "description": "Current status of the account"
+        },
+        "accountOwner": {
+          "type": "string",
+          "description": "Name of the account owner"
+        },
+        "depositor": {
+          "type": "string",
+          "description": "Authorized depositor name"
+        },
+        "city": {
+          "type": "string",
+          "description": "City of the account"
+        },
+        "password": {
+          "type": "string",
+          "description": "Unified record password for authorized updates"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Additional work notes and monitoring logs"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "clientName",
+        "orderNumber",
+        "status",
+        "city",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "accounts": {
+      "schema": "AccountRecord",
+      "description": "Collection of account tracking records synced to Firebase Firestore"
+    }
+  }
+}
